@@ -63,6 +63,12 @@ new quarter's data before reusing any of it.
 - Do not quote object or field counts as impact.
 - Never invent figures (for example "100% efficiency"). Design-based claims should be confirmed with the team.
 
+**Header and footer (team standard, December 2026)**
+- Every content slide: "INSIGHT GLOBAL | MANAGED TALENT SERVICES" top left with the section name under it,
+  the Ascension logo top right, the colour IG logo bottom left, and
+  "Insight Global × Ascension | FY27 Q1 QBR" with the page number bottom right. Title and closing slides keep
+  their own design. `clean_team_deck.py` applies this to an existing deck and sets every font to Trenda IG Text.
+
 **Content**
 - The quarter can run past its last month: FY27 PI-1 included the IP sprint into mid-October.
 - Count work items from the Jira export **plus** any sprint missing from it (Sprint 5 came from a sprint
